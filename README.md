@@ -9,6 +9,10 @@
 - ⚡ Fun fact: ...
 -->
 
+<a href="https://keepandroidopen.org/"><img width="80" height="80" alt="keepandroidopen.org" src="https://keepandroidopen.org/img/altered-deal.png" />
+</a>
+
+
 I really enjoy contributing translations to various open-source software projects:
 - https://crowdin.com/profile/ikanakova
 - https://hosted.weblate.org/user/ikanakova
