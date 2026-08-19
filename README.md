@@ -9,7 +9,7 @@
 - ⚡ Fun fact: ...
 -->
 
-<a href="https://keepandroidopen.org/"><img width="80" height="80" alt="keepandroidopen.org" src="https://keepandroidopen.org/img/altered-deal.png" />
+<a href="https://keepandroidopen.org/" target="_blank"><img width="80" height="80" alt="keepandroidopen.org" title="Keep Android Open" src="https://keepandroidopen.org/img/altered-deal.png" />
 </a>
 
 
